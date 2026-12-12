@@ -1,8 +1,8 @@
 # Computer Networks Lab — Cisco Packet Tracer Programs
 
-## 1. List of All 12 Experiments
+## 1. List of Experiments
 
-| No. | Experiment Name | One-Line Description |
+| No. | Experiment Name | Description |
 |---:|---|---|
 | 1 | Simple PDU using Hub and Switch | Create a LAN using hubs and switches, send packets between PCs using Simple PDU, and verify communication using ping. |
 | 2 | Router IP Configuration and Ping Responses | Configure router interfaces with IP addresses and explore Reply, Request Timed Out and Destination Unreachable messages. |
